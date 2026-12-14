@@ -1,0 +1,16 @@
+{
+  "name": "aurum-digital-hub-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "npx serve out",
+    "deploy": "npm run build && npx wrangler pages deploy out --project-name aurum-demo"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  }
+}
